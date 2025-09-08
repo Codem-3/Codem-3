@@ -390,6 +390,11 @@ Certain projects are open for contributions, fostering a collaborative learning 
     <td><strong>Language</strong></td>
   </tr>
   <tr>
+    <td><a href="https://github.com/Codem-3/Docker-Learning-Guide">Docker</a></td>
+    <td>Comprehensive Docker learning guide and practical examples for containerization.</td>
+    <td><strong>Docker</strong></td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/Codem-3/SCSS">SCSS</a></td>
     <td>A comprehensive collection of SCSS examples and tutorials to help you master CSS preprocessing with Sass.</td>
     <td><strong>SCSS</strong></td>
