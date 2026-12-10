@@ -1,518 +1,723 @@
-<!-- <div align="center">
-   <img src="https://github.com/user-attachments/assets/4aa1ece5-e87b-4526-8113-33b5371ea14c" width="400px">
-</div> -->
-
 ![banner-01](https://github.com/user-attachments/assets/7ae7e896-f2eb-4075-92f4-68157c2f1fa6)
 
-<!--
-<h1 align="center">
-  About This GitHub  &nbsp; <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Shark.png" alt="Shark" width="40" />
-</h1> -->
-
 <hr/>
 
-# Welcome, Innovators! &nbsp; <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Saluting%20Face.png" alt="Saluting Face" width="28" />
+# Welcome, Innovators!
 
+This is the public workspace of **Codem3**, a web and mobile development studio building products for startups and growing businesses.
 
-Welcome to a structured hub of projects, resources, and tools—designed to support clients and fellow developers in boosting productivity and learning. This is a **summary of my learning journey**, where I share everything I’ve experienced, learned, and explored across various fields. Here’s what you’ll find:
+Client work stays private. What you'll find here is the open side: earlier and personal projects, developer tools, starter templates and course notes, updated whenever I learn something new.
 
-## Professional Project Code
+- **Projects** — web, mobile and back-end work, with a live demo wherever one exists.
+- **Developer tools** — extensions and starter structures that cut setup time.
+- **Documentation** — each repo has a README with its structure, stack, setup steps and screenshots.
+- **Learning notes** — course summaries and exercises across web, Android, back-end and DevOps.
+- **Open source** — repos marked *Allowed* welcome contributions; see the Contribution section in each one.
 
-Explore high-quality, well-organized codebases from my professional projects. Client and company projects are now locked and hidden for privacy and security reasons. However, if you're a **student, learner, or client looking to review code**, I’ve left some of my older projects below for you to explore, review, or practice with. I update them with new knowledge whenever I have free time.
+## Usage & Licensing
 
-## Developer Tools & Extensions
-
-Enhance your workflow with custom tools and extensions designed to streamline development and improve efficiency.
-
-## Starter Projects for Beginners
-
-Jump-start your learning with structured starter projects that come with optimal file organization and pre-configured libraries. No setup hassle—just start coding!
-
-## Comprehensive Documentation
-
-Each project includes a detailed README with file structures, tools used, live links, and step-by-step setup guides. Screenshots and demos ensure a smooth experience.
-
-## Course Summaries & Learning Resources
-
-Access concise summaries from courses I’ve taken, packed with valuable insights and key concepts to help students and self-learners accelerate their growth.
-
-## Collaborative & Open-Source Projects
-
-Certain projects are open for contributions, fostering a collaborative learning environment. Check the **Contribution** section for participation guidelines.
+- **View Only:** *Copyrighted. You can browse the code, but copying, modifying or redistributing it is not permitted.*
+- **With Terms:** *Contributions and changes are welcome under the repo's terms. Commercial use needs prior approval or a license.*
+- **Allowed:** *Free to use, modify and contribute to.*
 
 ---
 
-<!--
-<hr/>
-
-<div align="center">
-
-<h3 align="center">
-<a href="https://www.upwork.com/freelancers/~019d1b98220787822b">		  
-  <img src="https://cdn.worldvectorlogo.com/logos/upwork-roundedsquare-1.svg" alt="upwork" width="60px" />
-</a>
-  &nbsp;
-<a href="https://www.linkedin.com/in/3-mohamed/">
-	<img src="https://cdn.worldvectorlogo.com/logos/linkedin-icon-3.svg" width="60px" alt="LinkedIn">
-</a>
-	  &nbsp;
-<a href="mailto:mohamed.devmaster@gmail.com">
-	<img src="https://cdn.worldvectorlogo.com/logos/mail-ios.svg" width="60px" alt="mail">
-</a>
-</h3>
-
-</div> 
--->
-
-
-## 🔍 Legal Notice
-
-- **View Only:** *Projects are protected by copyright. They can be viewed but not edited. Unauthorized use, modification, or redistribution may result in legal action.*
-- **Allowed (with legal terms):** *Contributions or modifications are permitted under specific conditions. Commercial or profitable use requires prior approval or rights purchase.*
-- **Allowed:** *Free to use, modify, and contribute without restrictions.*
-
----
-
-<img src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.gif">
+<p align="center"><img src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.gif" width="100%" /></p>
 <table>
   <tr>
-    <td align='center'>
-        <img alt="codem" width="40px" src="https://github.com/user-attachments/assets/fd88fd45-8ef1-4ca3-9729-c2eddc6bd9d2" />
-	</td>
-    <td colspan="4" align='center'><strong>Web Development Projects</strong></td>
+    <td align='center'><img alt="codem" width="40px" src="https://github.com/user-attachments/assets/fd88fd45-8ef1-4ca3-9729-c2eddc6bd9d2" /></td>
+    <td colspan="3" align='center'><strong>Web Development Projects</strong></td>
   </tr>
   <tr>
-    <td><strong>Repository</strong></td>
-    <td><strong>Description</strong></td>
-    <td><strong>Live</strong></td>
-    <td><strong>Contribution</strong></td>
+<td width="210"><strong>Repository</strong></td>
+    <td width="560"><strong>Description</strong></td>
+    <td width="90" align="center"><strong>Live</strong></td>
+    <td width="150" align="center"><strong>Contribution</strong></td>
   </tr>
   <tr>
     <td>CAIO</td>
-    <td><strong>AI-Powered SaaS Platform to Run and Grow Your Business</strong></td>
-    <td><a href="https://caio-six.vercel.app/">Live</a></td>
-    <td>View Only</td>
+    <td>AI-powered SaaS platform to run and grow a business</td>
+    <td align="center"><a href="https://caio-six.vercel.app/">↗</a></td>
+    <td align="center">View Only</td>
   </tr>
   <tr>
     <td><a href="https://github.com/Codem-3/EliteHomes">EliteHomes</a></td>
-    <td><strong>Real Estate Landing Page with React & TypeScript</strong></td>
-    <td><a href="https://elite-homes-mu.vercel.app/">Live</a></td>
-    <td>Allowed</td>
-  </tr>
-  <tr>
-    <td>Medigap</td>
-    <td>Medicare Lead Generation Page</td>
-    <td><a href="https://codem-3.github.io/Medigap/">Live</a></td>
-    <td>View Only</td>
-  </tr>
-  <tr>
-    <td>MediCare</td>
-    <td>Medicare Lead Generation Page</td>
-    <td><a href="https://codem-3.github.io/MediCare/">Live</a></td>
-    <td>View Only</td>
+    <td>Real estate landing page — React & TypeScript</td>
+    <td align="center"><a href="https://elite-homes-mu.vercel.app/">↗</a></td>
+    <td align="center">Allowed</td>
   </tr>
   <tr>
     <td>HerniaCare</td>
-    <td>Next.js Medical Website with CMS Dashboard</td>
-    <td><a href="https://hernia-care.vercel.app/">Live</a></td>
-    <td>View Only</td>
-  </tr>  
-  <tr>
-    <td>CHAPPY</td>
-    <td>AI Video Assistant Landing Page for Insurance, Mortgage, and Debt Help</td>
-    <td><a href="https://chappy-v2.vercel.app/">Live</a></td>
-    <td>View Only</td>
-  </tr>
-  <tr>
-    <td>AllTalk</td>
-    <td>Telesales CRM Landing Page – Built for Speed & Conversion</td>
-    <td><a href="https://all-talk.vercel.app/">Live</a></td>
-    <td>View Only</td>
-  </tr>
-  <tr>
-    <td>Chappy</td>
-    <td>AI Video Assistant Landing Page | Real-Time Lead Generation</td>
-    <td><a href="https://chappy-tau.vercel.app/">Live</a></td>
-    <td>View Only</td>
-  </tr>  
-  <tr>
-    <td>Codem</td>
-    <td>Responsive Company Website – HTML, CSS, JavaScript</td>
-    <td><a href="https://codem-3.github.io/codem/">Live</a></td>
-    <td>View Only</td>
+    <td>Medical website with a CMS dashboard — Next.js</td>
+    <td align="center"><a href="https://hernia-care.vercel.app/">↗</a></td>
+    <td align="center">View Only</td>
   </tr>
   <tr>
     <td>CoFinance</td>
-    <td>AI-Powered All-in-One Financial Management Platform</td>
-    <td><a href="https://co-finance.vercel.app/">Live</a></td>
-    <td>View Only</td>
+    <td>AI-powered, all-in-one financial management platform</td>
+    <td align="center"><a href="https://co-finance.vercel.app/">↗</a></td>
+    <td align="center">View Only</td>
   </tr>
   <tr>
-    <td>Luxe Chronos</td>
-    <td>Luxe Chronos is a redesigned and rebuilt landing page for a luxury watches shop.</td>
-    <td><a href="https://luxe-chronos.vercel.app/">Live</a></td>
-    <td>View Only</td>
+    <td>The Runway Edit</td>
+    <td>Shop-the-look fashion experience</td>
+    <td align="center"><a href="https://codem-3.github.io/try-the-look/">↗</a></td>
+    <td align="center">View Only</td>
+  </tr>
+  <tr>
+    <td>Maison Vell</td>
+    <td>Runway lookbook you browse by dragging through the looks</td>
+    <td align="center"><a href="https://codem-3.github.io/maison-vell/">↗</a></td>
+    <td align="center">View Only</td>
+  </tr>
+  <tr>
+    <td>Facet</td>
+    <td>Real-time 3D glass material studio in the browser</td>
+    <td align="center"><a href="https://codem-3.github.io/facet/">↗</a></td>
+    <td align="center">View Only</td>
+  </tr>
+  <tr>
+    <td>Iron Ox</td>
+    <td>Restaurant website with a 3D hero section</td>
+    <td align="center">Soon</td>
+    <td align="center">View Only</td>
+  </tr>
+  <tr>
+    <td>EcoPreview</td>
+    <td>Plant shop with a working cart</td>
+    <td align="center">In progress</td>
+    <td align="center">View Only</td>
+  </tr>
+  <tr>
+    <td>GoDigital</td>
+    <td>Modern web application built with React</td>
+    <td align="center">—</td>
+    <td align="center">View Only</td>
+  </tr>
+  <tr>
+    <td>CHAPPY</td>
+    <td>AI video assistant landing page for insurance, mortgage and debt help</td>
+    <td align="center"><a href="https://chappy-v2.vercel.app/">↗</a></td>
+    <td align="center">View Only</td>
+  </tr>
+  <tr>
+    <td>Chappy</td>
+    <td>Real-time lead generation page for an AI video assistant</td>
+    <td align="center"><a href="https://chappy-tau.vercel.app/">↗</a></td>
+    <td align="center">View Only</td>
+  </tr>
+  <tr>
+    <td>AllTalk</td>
+    <td>Telesales CRM landing page built for speed and conversion</td>
+    <td align="center"><a href="https://all-talk.vercel.app/">↗</a></td>
+    <td align="center">View Only</td>
+  </tr>
+  <tr>
+    <td>Medigap</td>
+    <td>Medicare lead generation landing page</td>
+    <td align="center"><a href="https://codem-3.github.io/Medigap/">↗</a></td>
+    <td align="center">View Only</td>
+  </tr>
+  <tr>
+    <td>MediCare</td>
+    <td>Medicare lead generation landing page</td>
+    <td align="center"><a href="https://codem-3.github.io/MediCare/">↗</a></td>
+    <td align="center">View Only</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/Luxe-Chronos">Luxe Chronos</a></td>
+    <td>Redesigned landing page for a luxury watch store</td>
+    <td align="center"><a href="https://luxe-chronos.vercel.app/">↗</a></td>
+    <td align="center">View Only</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/TechNova-Solutions">TechNova Solutions</a></td>
+    <td>Single-page React site for a technology company</td>
+    <td align="center"><a href="https://tech-nova-solutions.vercel.app/">↗</a></td>
+    <td align="center">View Only</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/NavMaster">NavMaster</a></td>
+    <td>Responsive navigation bar built for a freelance client</td>
+    <td align="center"><a href="https://codem-3.github.io/NavMaster/">↗</a></td>
+    <td align="center">View Only</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/haypp">Haypp</a></td>
+    <td>Product card list component</td>
+    <td align="center"><a href="https://haypp.vercel.app/">↗</a></td>
+    <td align="center">View Only</td>
+  </tr>
+  <tr>
+    <td>Codem</td>
+    <td>Responsive company website — HTML, CSS, JavaScript</td>
+    <td align="center"><a href="https://codem-3.github.io/codem/">↗</a></td>
+    <td align="center">View Only</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/hotel-reservation-app">Hotel Reservation</a></td>
+    <td>Hotel reservation app — Angular</td>
+    <td align="center">—</td>
+    <td align="center">View Only</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/appointment-app">Appointment App</a></td>
+    <td>Appointment booking app — Angular</td>
+    <td align="center">—</td>
+    <td align="center">View Only</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/PDF-Invoice-Generator">PDF Invoice Generator</a></td>
+    <td>Create and download PDF invoices in the browser</td>
+    <td align="center">—</td>
+    <td align="center">View Only</td>
   </tr>
   <tr>
     <td><a href="https://github.com/Codem-3/Fyrre-Magazine">Fyrre Magazine</a></td>
-    <td>Modern Magazine Website with React, Vite, and Tailwind CSS</td>
-    <td><a href="https://fyrre-magazine-self.vercel.app">Live</a></td>
-    <td>Allowed</td>
+    <td>Modern magazine website — React, Vite, Tailwind CSS</td>
+    <td align="center"><a href="https://fyrre-magazine-self.vercel.app/">↗</a></td>
+    <td align="center">Allowed</td>
   </tr>
   <tr>
     <td><a href="https://github.com/Codem-3/BOARD">BOARD</a></td>
-    <td>Landing Page for Gaming Platform | Responsive UI with React</td>
-    <td><a href="https://board-nine-wheat.vercel.app/">Live</a></td>
-    <td>Allowed</td>
+    <td>Responsive landing page for a gaming platform — React</td>
+    <td align="center"><a href="https://board-nine-wheat.vercel.app/">↗</a></td>
+    <td align="center">Allowed</td>
   </tr>
   <tr>
     <td><a href="https://github.com/Codem-3/Master">Master</a></td>
-    <td>Portfolio Website</td>
-    <td><a href="https://master-two-sigma.vercel.app/">Live</a></td>
-    <td>Allowed</td>
+    <td>Personal portfolio website</td>
+    <td align="center"><a href="https://master-two-sigma.vercel.app/">↗</a></td>
+    <td align="center">Allowed</td>
   </tr>
   <tr>
     <td><a href="https://github.com/Codem-3/Florenza">Florenza</a></td>
-    <td>Online Flower & Candle E-commerce Platform</td>
-    <td><a href="https://Codem-3.github.io/Florenza/">Live</a></td>
-    <td>Allowed (with legal terms)</td>
+    <td>Online flower and candle store</td>
+    <td align="center"><a href="https://codem-3.github.io/Florenza/">↗</a></td>
+    <td align="center">With Terms</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Codem-3/CLICON">C L I C O N</a></td>
-    <td>Modern React eCommerce Web Application</td>
-    <td><a href="https://clicon-tau.vercel.app/">Live</a></td>
-    <td>Allowed (with legal terms)</td>
+    <td><a href="https://github.com/Codem-3/CLICON">CLICON</a></td>
+    <td>E-commerce web application — React</td>
+    <td align="center"><a href="https://clicon-tau.vercel.app/">↗</a></td>
+    <td align="center">With Terms</td>
   </tr>
   <tr>
     <td><a href="https://github.com/Codem-3/ITI-Movies">New Movie</a></td>
-    <td>New Movie – Explore Popular Movies Web App</td>
-    <td><a href="https://iti-movies.vercel.app/">Live</a></td>
-    <td>Allowed</td>
+    <td>Movie discovery app for browsing popular titles</td>
+    <td align="center"><a href="https://iti-movies.vercel.app/">↗</a></td>
+    <td align="center">Allowed</td>
   </tr>
   <tr>
     <td><a href="https://github.com/Codem-3/Rivo">Rivo</a></td>
-    <td>Fashion eCommerce Landing Page</td>
-    <td><a href="https://rivo-one.vercel.app/">Live</a></td>
-    <td>Allowed</td>
+    <td>Fashion e-commerce landing page</td>
+    <td align="center"><a href="https://rivo-one.vercel.app/">↗</a></td>
+    <td align="center">Allowed</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Codem-3/XnO">XnO</a></td>
-    <td>XnO – Interactive Tic-Tac-Toe Game</td>
-    <td><a href="https://xn-o.vercel.app/">Live</a></td>
-    <td>Allowed</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Codem-3/Done-it">Done-it</a></td>
-    <td>Task Management App | React, Vite, Context API, Tailwind CSS</td>
-    <td><a href="https://todo-one-gold.vercel.app/">Live</a></td>
-    <td>Allowed</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Codem-3/CloneGPT">CloneGPT</a></td>
-    <td>This repository contains a clone of the user interface for ChatGPT, built using React, Vite, and Tailwind CSS</td>
-    <td><a href="https://Codem-3.github.io/CloneGPT/">Live</a></td>
-    <td>Allowed</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Codem-3/Virtual_Project">CareHub</a></td>
-    <td>Revolutionizing Healthcare Through Technology</td>
-    <td>Updating to a new version</td>
-    <td>View Only</td>
+    <td><a href="https://github.com/Codem-3/insurance">Insurance</a></td>
+    <td>Insurance website clone — NTI internship task</td>
+    <td align="center"><a href="https://codem-3.github.io/insurance/">↗</a></td>
+    <td align="center">Allowed</td>
   </tr>
   <tr>
     <td><a href="https://github.com/Codem-3/MAIZ">MAIZ</a></td>
-    <td>MAIZ – Saudi Cuisine Restaurant Website</td>
-    <td><a href="https://Codem-3.github.io/MAIZ/">Live</a></td>
-    <td>Allowed</td>
+    <td>Website for a Saudi cuisine restaurant</td>
+    <td align="center"><a href="https://codem-3.github.io/MAIZ/">↗</a></td>
+    <td align="center">Allowed</td>
   </tr>
   <tr>
     <td><a href="https://github.com/Codem-3/WeatherWise">Weather Wise</a></td>
-    <td>WeatherWise – Real-Time Weather Forecasting Web App</td>
-    <td><a href="https://Codem-3.github.io/WeatherWise/">Live</a></td>
-    <td>Allowed</td>
+    <td>Real-time weather forecast app</td>
+    <td align="center"><a href="https://codem-3.github.io/WeatherWise/">↗</a></td>
+    <td align="center">Allowed</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/Done-it">Done-it</a></td>
+    <td>Task manager — React, Vite, Context API, Tailwind CSS</td>
+    <td align="center"><a href="https://todo-one-gold.vercel.app/">↗</a></td>
+    <td align="center">Allowed</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/CloneGPT">CloneGPT</a></td>
+    <td>ChatGPT interface clone — React, Vite, Tailwind CSS</td>
+    <td align="center"><a href="https://codem-3.github.io/CloneGPT/">↗</a></td>
+    <td align="center">Allowed</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/XnO">XnO</a></td>
+    <td>Interactive Tic-Tac-Toe game</td>
+    <td align="center"><a href="https://xn-o.vercel.app/">↗</a></td>
+    <td align="center">Allowed</td>
   </tr>
   <tr>
     <td><a href="https://github.com/Codem-3/Egypt-ID">Egypt ID</a></td>
-    <td>Allows users to input their Egyptian national ID number and extract information such as their city, date of birth, and gender.</td>
-    <td><a href="https://Codem-3.github.io/Egypt-ID/">Live</a></td>
-    <td>Allowed</td>
+    <td>Reads city, birth date and gender from an Egyptian national ID number</td>
+    <td align="center"><a href="https://codem-3.github.io/Egypt-ID/">↗</a></td>
+    <td align="center">Allowed</td>
   </tr>
   <tr>
     <td><a href="https://github.com/Codem-3/Portfolio-ITI">Portfolio-ITI</a></td>
-    <td>ITI final project portfolio!</td>
-    <td><a href="https://Codem-3.github.io/Portfolio-ITI/">Live</a></td>
-    <td>Allowed</td>
+    <td>ITI final project portfolio</td>
+    <td align="center"><a href="https://codem-3.github.io/Portfolio-ITI/">↗</a></td>
+    <td align="center">Allowed</td>
   </tr>
   <tr>
     <td><a href="https://github.com/Codem-3/JavaScript-ITI-Task">ToDo List</a></td>
-    <td>Simple ToDo List Built with Vanilla JavaScript</td>
-    <td><a href="https://Codem-3.github.io/JavaScript-ITI-Task/">Live</a></td>
-    <td>Allowed</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Codem-3/Simple-Chess-Game">Simple Chess</a></td>
-    <td>Web Application To Play Chess With AI</td>
-    <td>Soon</td>
-    <td>Allowed</td>
+    <td>Simple to-do list in vanilla JavaScript</td>
+    <td align="center"><a href="https://codem-3.github.io/JavaScript-ITI-Task/">↗</a></td>
+    <td align="center">Allowed</td>
   </tr>
   <tr>
     <td><a href="https://github.com/Codem-3/RemasterLabs">RemasterLabs</a></td>
-    <td>A collection of 50+ web projects that have been reimagined and remastered.</td>
-    <td><a href="https://Codem-3.github.io/RemasterLabs/">Live</a></td>
-    <td>Allowed</td>
+    <td>50+ web projects reimagined and rebuilt</td>
+    <td align="center"><a href="https://codem-3.github.io/RemasterLabs/">↗</a></td>
+    <td align="center">Allowed</td>
   </tr>
   <tr>
     <td><a href="https://github.com/Codem-3/Screw-Card">Screw Game Card</a></td>
-    <td>Screw Game Points Tracker</td>
-    <td><a href="https://Codem-3.github.io/Screw-Card/">Live</a></td>
-    <td>Allowed</td>
+    <td>Points tracker for the Screw card game</td>
+    <td align="center"><a href="https://codem-3.github.io/Screw-Card/">↗</a></td>
+    <td align="center">Allowed</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/Virtual_Project">CareHub</a></td>
+    <td>Healthcare platform</td>
+    <td align="center">Updating</td>
+    <td align="center">View Only</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/Simple-Chess-Game">Simple Chess</a></td>
+    <td>Play chess against an AI</td>
+    <td align="center">Soon</td>
+    <td align="center">Allowed</td>
   </tr>
 </table>
 
+<hr/>
+
+<table>
+  <tr>
+    <td align='center'><img alt="codem" width="40px" src="https://github.com/user-attachments/assets/fd88fd45-8ef1-4ca3-9729-c2eddc6bd9d2" /></td>
+    <td colspan="3" align='center'><strong>Back-End &amp; Full-Stack Projects</strong></td>
+  </tr>
+  <tr>
+<td width="210"><strong>Repository</strong></td>
+    <td width="560"><strong>Description</strong></td>
+    <td width="90" align="center"><strong>Stack</strong></td>
+    <td width="150" align="center"><strong>Contribution</strong></td>
+  </tr>
+  <tr>
+    <td>Dawaya</td>
+    <td>Offline-first, Arabic-first pharmacy management system for Egypt</td>
+    <td align="center">TypeScript</td>
+    <td align="center">View Only</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/LittleLemon-API">LittleLemon API</a></td>
+    <td>RESTful API with role-based access — Django REST Framework</td>
+    <td align="center">Python</td>
+    <td align="center">View Only</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/Capston-Little-Lemon">Little Lemon Capstone</a></td>
+    <td>Table booking system and menu API — Meta back-end capstone</td>
+    <td align="center">Python</td>
+    <td align="center">View Only</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/Little-Lemon-Restaurant">Little Lemon Restaurant</a></td>
+    <td>Restaurant website with menu and booking pages — Django</td>
+    <td align="center">Django</td>
+    <td align="center">View Only</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/Little-Lemon-available-booking-times">Little Lemon Booking Times</a></td>
+    <td>Available booking times feature for the Little Lemon app</td>
+    <td align="center">Django</td>
+    <td align="center">View Only</td>
+  </tr>
+</table>
 
 <hr/>
 
-
-<img src="https://user-images.githubusercontent.com/74038190/215768208-3bf3dda8-eeea-40ee-a58b-f5ac529685bf.gif">
+<p align="center"><img src="https://user-images.githubusercontent.com/74038190/215768208-3bf3dda8-eeea-40ee-a58b-f5ac529685bf.gif" width="100%" /></p>
 <table>
   <tr>
     <td align='center'><img alt="codem" width="40px" src="https://github.com/user-attachments/assets/fd88fd45-8ef1-4ca3-9729-c2eddc6bd9d2" /></td>
     <td colspan="3" align='center'><strong>Mobile App Development Projects</strong></td>
   </tr>
   <tr>
-    <td><strong>Repo</strong></td>
-    <td><strong>Description</strong></td>
-    <td><strong>Language</strong></td>
-    <td><strong>Contribution</strong></td>
+<td width="210"><strong>Repository</strong></td>
+    <td width="560"><strong>Description</strong></td>
+    <td width="90" align="center"><strong>Language</strong></td>
+    <td width="150" align="center"><strong>Contribution</strong></td>
   </tr>
   <tr>
     <td><a href="https://github.com/Codem-3/Little-Limon">Little Lemon</a></td>
-    <td>Android App Development</td>
-    <td><strong>Kotlin</strong></td>
-    <td>View Only</td>
+    <td>Restaurant app for Android</td>
+    <td align="center">Kotlin</td>
+    <td align="center">View Only</td>
   </tr>
   <tr>
     <td><a href="https://github.com/Codem-3/FitWave">FitWave</a></td>
-    <td>Kotlin Mobile App – Ultimate Fitness App</td>
-    <td><strong>Kotlin</strong></td>
-    <td>Allowed</td>
+    <td>Fitness tracking app</td>
+    <td align="center">Kotlin</td>
+    <td align="center">Allowed</td>
   </tr>
   <tr>
     <td><a href="https://github.com/Codem-3/BrandStep">BrandStep</a></td>
-    <td>Kotlin eCommerce App – Fashion & Footwear Shopping</td>
-    <td><strong>Kotlin</strong></td>
-    <td>Allowed</td>
+    <td>Fashion and footwear shopping app</td>
+    <td align="center">Kotlin</td>
+    <td align="center">Allowed</td>
   </tr>
   <tr>
     <td><a href="https://github.com/Codem-3/ToDoWiz">ToDoWiz</a></td>
-    <td>MVVM Application for iOS and Android with Compose Multiplatform in Kotlin</td>
-    <td><strong>Kotlin Multiplatform</strong></td>
-    <td>Allowed</td>
+    <td>MVVM to-do app for iOS and Android</td>
+    <td align="center">Kotlin Multiplatform</td>
+    <td align="center">Allowed</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Codem-3/Pizza-Slice">Pizza Slice</a></td>
-    <td>UI Restaurant Menu And Orders App</td>
-    <td><strong>Flutter</strong></td>
-    <td>Allowed</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Codem-3/Calculator">Calculator</a></td>
-    <td>Simple Calculator Application Built Using Kotlin</td>
-    <td><strong>Kotlin</strong></td>
-    <td>Allowed</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Codem-3/Firebase-Email-Authentication">Firebase Authentication</a></td>
-    <td>Firebase Authentication With Email</td>
-    <td><strong>Kotlin</strong></td>
-    <td>Allowed</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Codem-3/JetPack-Compose">Simple Ui</a></td>
-    <td>Jetpack Compose for building Android UIs</td>
-    <td><strong>Kotlin</strong></td>
-    <td>Allowed</td>
+    <td><a href="https://github.com/Codem-3/Pizza-Slice">Pizza Slice UI</a></td>
+    <td>Restaurant menu and ordering app</td>
+    <td align="center">Flutter</td>
+    <td align="center">Allowed</td>
   </tr>
   <tr>
     <td><a href="https://github.com/Codem-3/Little-Lemon-Menu">Little Lemon Menu</a></td>
-    <td>Implementation For Sorting, Searching, Filtering, Opening Products</td>
-    <td><strong>Kotlin</strong></td>
-    <td>Allowed</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Codem-3/CatHub_SignUp">CatHub</a></td>
-    <td>Simple UI Register Page With Animation 🐈‍⬛</td>
-    <td><strong>Kotlin</strong></td>
-    <td>Allowed</td>
+    <td>Product menu with sorting, search and filters</td>
+    <td align="center">Kotlin</td>
+    <td align="center">Allowed</td>
   </tr>
   <tr>
     <td><a href="https://github.com/Codem-3/LittleLemon-Menu-Editor">LittleLemon Menu Editor</a></td>
-    <td>Uses Room Persistence To Handle Local Storage of Menu Items in SQLite Database</td>
-    <td><strong>Kotlin</strong></td>
-    <td>Allowed</td>
-  </tr>
-</table>
-
-<hr/>
-
-<table>
-  <tr>
-    <td align='center'><img alt="codem" width="40px" src="https://github.com/user-attachments/assets/fd88fd45-8ef1-4ca3-9729-c2eddc6bd9d2" /></td>
-    <td colspan="2" align='center'><strong>Tools, Extensions, Libraries, and Projects Developed to Enhance Developer Efficiency and Speed Up Workflow</strong></td>
+    <td>Menu editor stored locally with Room (SQLite)</td>
+    <td align="center">Kotlin</td>
+    <td align="center">Allowed</td>
   </tr>
   <tr>
-    <td><strong>Repository</strong></td>
-    <td><strong>Description</strong></td>
-    <td><strong>Type/Live</strong></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Codem-3/ReactProjectStructure">React Project Structure</a></td>
-    <td>Provides a professional and modular structure for the quick development of Vite [React] projects. It is designed to help developers get started quickly without spending much time setting up the basic project structure.</td>
-    <td><strong>Project Structure</strong></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Codem-3/Outliner">Outliner</a></td>
-    <td>Chrome extension for web developers to inspect and outline elements with customizable styles and detailed element information.</td>
-    <td><a href="https://chromewebstore.google.com/detail/outliner/fmlhdamodbalamandkndpadmadlmgkmg">Chrome Store</a></td>
-  </tr>
-</table>
-
-<hr/>
-
-<table>
-  <tr>
-    <td align='center'><img alt="codem" width="40px" src="https://github.com/user-attachments/assets/fd88fd45-8ef1-4ca3-9729-c2eddc6bd9d2" /></td>
-    <td colspan="2" align='center'><strong>Summary of Completed Programming Courses, Fundamentals, and Problem-Solving Skills</strong></td>
-  </tr>
-  <tr>
-    <td><strong>Repository</strong></td>
-    <td><strong>Description</strong></td>
-    <td><strong>Language</strong></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Codem-3/Docker-Learning-Guide">Docker</a></td>
-    <td>Comprehensive Docker learning guide and practical examples for containerization.</td>
-    <td><strong>Docker</strong></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Codem-3/SCSS">SCSS</a></td>
-    <td>A comprehensive collection of SCSS examples and tutorials to help you master CSS preprocessing with Sass.</td>
-    <td><strong>SCSS</strong></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Codem-3/Python">Python Learning</a></td>
-    <td>Collection of Python tutorials and examples designed to help you master Python programming from basics to advanced concepts.</td>
-    <td><strong>Python</strong></td>
-  </tr> 
-  <tr>
-    <td><a href="https://github.com/Codem-3/LeetCode-Problem-Solutions">LeetCode-Problem-Solutions</a></td>
-    <td>A collection of my LeetCode problem solutions.</td>
-    <td><strong>JS & Kotlin</strong></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Codem-3/Algorithms-DataStructures">Algorithms-DataStructures</a></td>
-    <td>Implement Algorithms and Data Structures.</td>
-    <td><strong>JavaScript</strong></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Codem-3/React-Native">React-Native</a></td>
-    <td>React Native Course Materials [ META ]</td>
-    <td><strong>React Native</strong></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Codem-3/React.js">React.js</a></td>
-    <td>React.js Course Materials [ META ]</td>
-    <td><strong>React.js</strong></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Codem-3/MongoDB">MongoDB</a></td>
-    <td>MongoDB Comprehensive Guide</td>
-    <td><strong>MongoDB</strong></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Codem-3/ES6-ITI-Course">ES6-ITI-Course</a></td>
-    <td>ECMAScript Course</td>
-    <td><strong>ECMAScript</strong></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Codem-3/JavaScript-ITI-Course">JavaScript-ITI-Course</a></td>
-    <td>Vanilla JS Course</td>
-    <td><strong>Vanilla JS</strong></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Codem-3/Kotlin-Coroutines">Kotlin Coroutines</a></td>
-    <td>Kotlin Coroutines Resources</td>
-    <td><strong>Kotlin</strong></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Codem-3/Working-With-Data">Working-With-Data</a></td>
-    <td>Being able to fetch data from the network, store data in a database as a table, extract the data for use, present the data</td>
-    <td><strong>Kotlin</strong></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Codem-3/SQL">SQL</a></td>
-    <td>This repository is dedicated to providing comprehensive examples and explanations of SQL commands</td>
-    <td><strong>SQL</strong></td>
+    <td><a href="https://github.com/Codem-3/Little-Lemon-UI">Little Lemon UI</a></td>
+    <td>Restaurant app UI</td>
+    <td align="center">Kotlin</td>
+    <td align="center">Allowed</td>
   </tr>
   <tr>
     <td><a href="https://github.com/Codem-3/Firebase-Email-Authentication">Firebase Authentication</a></td>
-    <td>Firebase Authentication With Email</td>
-    <td><strong>Kotlin</strong></td>
+    <td>Email sign-in with Firebase</td>
+    <td align="center">Kotlin</td>
+    <td align="center">Allowed</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Codem-3/Room_Database">Room_Database</a></td>
-    <td>This repository contains an example of how to use Room Database in an Android application</td>
-    <td><strong>Kotlin</strong></td>
+    <td><a href="https://github.com/Codem-3/Firebase-GoogleAC-Authentication">Firebase Google Sign-In</a></td>
+    <td>Google account sign-in with Firebase</td>
+    <td align="center">Kotlin</td>
+    <td align="center">Allowed</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Codem-3/CreationalPatterns-FactoryPattern">CreationalPatterns-FactoryPattern</a></td>
-    <td>Implementation on Creational Patterns - Factory Pattern</td>
-    <td><strong>Kotlin</strong></td>
+    <td><a href="https://github.com/Codem-3/CatHub_SignUp">CatHub</a></td>
+    <td>Animated sign-up screen</td>
+    <td align="center">Kotlin</td>
+    <td align="center">Allowed</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Codem-3/CreationalPatterns-BuilderPattern">CreationalPatterns-BuilderPattern</a></td>
-    <td>Implementation on Creational Patterns - Build Pattern</td>
-    <td><strong>Kotlin</strong></td>
+    <td><a href="https://github.com/Codem-3/JetPack-Compose">Simple UI</a></td>
+    <td>Android UI built with Jetpack Compose</td>
+    <td align="center">Kotlin</td>
+    <td align="center">Allowed</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Codem-3/CreationalPatterns-SingletonPattern">CreationalPatterns-SingletonPattern</a></td>
-    <td>Implementation on Creational Patterns - Singleton Pattern</td>
-    <td><strong>Kotlin</strong></td>
+    <td><a href="https://github.com/Codem-3/Calculator">Calculator</a></td>
+    <td>Basic calculator app</td>
+    <td align="center">Kotlin</td>
+    <td align="center">Allowed</td>
+  </tr>
+</table>
+
+<hr/>
+
+<table>
+  <tr>
+    <td align='center'><img alt="codem" width="40px" src="https://github.com/user-attachments/assets/fd88fd45-8ef1-4ca3-9729-c2eddc6bd9d2" /></td>
+    <td colspan="2" align='center'><strong>Developer Tools, Extensions & Starter Structures</strong></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Codem-3/Architecture-Patterns">Architecture-Patterns</a></td>
-    <td>Implementation on MVC | MVB | MVVM in Android</td>
-    <td><strong>Kotlin</strong></td>
+<td width="230"><strong>Repository</strong></td>
+    <td width="590"><strong>Description</strong></td>
+    <td width="180" align="center"><strong>Type / Link</strong></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Codem-3/Vernam">Vernam</a></td>
-    <td>Implementation of Vernam Cipher in Cryptography</td>
-    <td><strong>Python</strong></td>
+    <td><a href="https://github.com/Codem-3/ReactProjectStructure">React Project Structure</a></td>
+    <td>Ready-made, modular structure for Vite + React projects</td>
+    <td align="center">Project Structure</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Codem-3/NTI-Web-Designer">WEB Designer</a></td>
-    <td>NTI WEB Designer Materials</td>
-    <td><strong>WEB Design</strong></td>
+    <td><a href="https://github.com/Codem-3/Django">Django Project Structure</a></td>
+    <td>Starter structure for Django projects</td>
+    <td align="center">Project Structure</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Codem-3/API">API</a></td>
-    <td>Handle API's in Android</td>
-    <td><strong>Kotlin</strong></td>
+    <td><a href="https://github.com/Codem-3/Outliner">Outliner</a></td>
+    <td>Chrome extension that outlines and inspects page elements with custom styles</td>
+    <td align="center"><a href="https://chromewebstore.google.com/detail/outliner/fmlhdamodbalamandkndpadmadlmgkmg">Chrome Web Store</a></td>
+  </tr>
+  <tr>
+    <td>Codem3 Invoice Builder</td>
+    <td>Single-file invoice builder in the Codem3 brand</td>
+    <td align="center">Private</td>
+  </tr>
+  <tr>
+    <td>Code Protection System</td>
+    <td>JavaScript-based system for protecting front-end source code</td>
+    <td align="center">Private</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/todo-reminder">ToDo Reminder</a></td>
+    <td>VS Code extension for reminders on TODO comments</td>
+    <td align="center">In development</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/My_Library">My Library</a></td>
+    <td>How to build and publish a Kotlin JVM library</td>
+    <td align="center">Library</td>
+  </tr>
+</table>
+
+<hr/>
+
+<table>
+  <tr>
+    <td align='center'><img alt="codem" width="40px" src="https://github.com/user-attachments/assets/fd88fd45-8ef1-4ca3-9729-c2eddc6bd9d2" /></td>
+    <td colspan="2" align='center'><strong>Course Summaries, Fundamentals & Problem Solving</strong></td>
+  </tr>
+  <tr>
+<td width="230"><strong>Repository</strong></td>
+    <td width="590"><strong>Description</strong></td>
+    <td width="180" align="center"><strong>Topic</strong></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/Docker-Learning-Guide">Docker</a></td>
+    <td>Docker guide with practical containerization examples</td>
+    <td align="center">Docker</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/Docker-Multi-Containers">Docker Multi-Containers</a></td>
+    <td>Running multi-container apps with Docker Compose</td>
+    <td align="center">Docker</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/angular-course">Angular Course</a></td>
+    <td>Hands-on practice of core Angular concepts</td>
+    <td align="center">Angular</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/React.js">React.js</a></td>
+    <td>Meta React course materials</td>
+    <td align="center">React.js</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/React-Native">React Native</a></td>
+    <td>Meta React Native course materials</td>
+    <td align="center">React Native</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/Meta-ReactNative-Exercise">React Native Exercise</a></td>
+    <td>Meta React Native final assessment</td>
+    <td align="center">React Native</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/Reactulator">Reactulator</a></td>
+    <td>Calculator built in React — Meta final assessment</td>
+    <td align="center">React.js</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/cypress-learn">Cypress</a></td>
+    <td>End-to-end testing examples with Cypress</td>
+    <td align="center">Cypress</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/ES6-ITI-Course">ES6</a></td>
+    <td>ECMAScript 6 course notes</td>
+    <td align="center">JavaScript</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/ES6-ITI-Task">ES6 Task</a></td>
+    <td>ITI summer internship task (MERN track)</td>
+    <td align="center">JavaScript</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/JavaScript-ITI-Course">JavaScript</a></td>
+    <td>Vanilla JavaScript course notes</td>
+    <td align="center">JavaScript</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/HTML-CSS-ITI-Task">HTML & CSS Task</a></td>
+    <td>ITI summer internship task (MERN track)</td>
+    <td align="center">HTML / CSS</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/SCSS">SCSS</a></td>
+    <td>Sass examples and tutorials</td>
+    <td align="center">SCSS</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/NTI-Web-Designer">Web Designer</a></td>
+    <td>NTI web design course materials</td>
+    <td align="center">Web Design</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/Python">Python</a></td>
+    <td>Python from basics to advanced topics</td>
+    <td align="center">Python</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/MongoDB">MongoDB</a></td>
+    <td>MongoDB guide</td>
+    <td align="center">MongoDB</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/SQL">SQL</a></td>
+    <td>SQL commands with examples and explanations</td>
+    <td align="center">SQL</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/LeetCode-Problem-Solutions">LeetCode Solutions</a></td>
+    <td>My LeetCode solutions</td>
+    <td align="center">JavaScript / Kotlin</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/Algorithms-DataStructures">Algorithms & Data Structures</a></td>
+    <td>Algorithm and data structure implementations</td>
+    <td align="center">JavaScript</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/KotlinCourse">Kotlin Course</a></td>
+    <td>Kotlin lessons and practice</td>
+    <td align="center">Kotlin</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/Kotlin-Coroutines">Kotlin Coroutines</a></td>
+    <td>Kotlin coroutines resources</td>
+    <td align="center">Kotlin</td>
   </tr>
   <tr>
     <td><a href="https://github.com/Codem-3/ReactiveX">ReactiveX</a></td>
-    <td>Practice on Reactive Extensions for Async Programming</td>
-    <td><strong>Kotlin</strong></td>
+    <td>Async programming with Reactive Extensions</td>
+    <td align="center">Kotlin</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Codem-3/KotlinCourse">KotlinCourse</a></td>
-    <td>Learn and Practice on Kotlin</td>
-    <td><strong>Kotlin</strong></td>
+    <td><a href="https://github.com/Codem-3/Architecture-Patterns">Architecture Patterns</a></td>
+    <td>MVC, MVP and MVVM on Android</td>
+    <td align="center">Kotlin</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/CreationalPatterns-FactoryPattern">Factory Pattern</a></td>
+    <td>Creational patterns: Factory</td>
+    <td align="center">Kotlin</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/CreationalPatterns-BuilderPattern">Builder Pattern</a></td>
+    <td>Creational patterns: Builder</td>
+    <td align="center">Kotlin</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/CreationalPatterns-SingletonPattern">Singleton Pattern</a></td>
+    <td>Creational patterns: Singleton</td>
+    <td align="center">Kotlin</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/Working-With-Data">Working With Data</a></td>
+    <td>Fetch, store and present data on Android</td>
+    <td align="center">Kotlin</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/API">API Handling</a></td>
+    <td>Working with APIs on Android</td>
+    <td align="center">Kotlin</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/REST-APIs-Retrofit">REST APIs with Retrofit</a></td>
+    <td>Calling REST APIs with Retrofit</td>
+    <td align="center">Kotlin</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/Room_Database">Room Database</a></td>
+    <td>Using Room in an Android app</td>
+    <td align="center">Kotlin</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/SQLite">SQLite</a></td>
+    <td>Handling a database with SQLite</td>
+    <td align="center">Kotlin</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/Data-Storage">Data Storage</a></td>
+    <td>Storing data on Android</td>
+    <td align="center">Kotlin</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/Shared-Preferences">Shared Preferences</a></td>
+    <td>Reading and writing with SharedPreferences</td>
+    <td align="center">Kotlin</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/Parsing-data-in-Kotlin">Parsing Data</a></td>
+    <td>Parsing data in Kotlin (Meta exercise)</td>
+    <td align="center">Kotlin</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/Data-Binding">Data Binding</a></td>
+    <td>Two-way data binding on Android</td>
+    <td align="center">Kotlin</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/Navigation">Navigation</a></td>
+    <td>Jetpack Navigation component</td>
+    <td align="center">Kotlin</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/JetpackCompose-BottomNavigation">Compose Bottom Navigation</a></td>
+    <td>Bottom navigation in Jetpack Compose</td>
+    <td align="center">Kotlin</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/JetpackCompose-Grid">Compose Grid</a></td>
+    <td>Grid layouts in Jetpack Compose</td>
+    <td align="center">Kotlin</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/JetpackCompose-List">Compose List</a></td>
+    <td>List and detail screens in Jetpack Compose</td>
+    <td align="center">Kotlin</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/App-Components">App Components</a></td>
+    <td>Practice on Android app components</td>
+    <td align="center">Kotlin</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/AlertDialog">AlertDialog</a></td>
+    <td>Dialogs on Android</td>
+    <td align="center">Kotlin</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/GoogleMaps">Google Maps</a></td>
+    <td>Google Maps in an Android app</td>
+    <td align="center">Kotlin</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/AdMob">AdMob</a></td>
+    <td>Integrating AdMob ads into an Android app</td>
+    <td align="center">Kotlin</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Codem-3/Vernam">Vernam Cipher</a></td>
+    <td>Vernam cipher implementation</td>
+    <td align="center">Python</td>
   </tr>
   <tr>
     <td><a href="https://github.com/Codem-3/computer-science">Open Source Society University</a></td>
-    <td>Path to a free self-taught education in Computer Science!</td>
-    <td><strong>CS</strong></td>
+    <td>Path to a free, self-taught computer science education</td>
+    <td align="center">CS</td>
   </tr>
 </table>
 
