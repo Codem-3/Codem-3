@@ -37,7 +37,7 @@ Client work stays private. What you'll find here is the open side: earlier and p
   <tr>
     <td>CAIO</td>
     <td>AI-powered SaaS platform to run and grow a business</td>
-    <td align="center"><a href="https://caio-six.vercel.app/">↗</a></td>
+    <td align="center"><a href="https://caio4u.com/">↗</a></td>
     <td align="center">View Only</td>
   </tr>
   <tr>
@@ -49,7 +49,7 @@ Client work stays private. What you'll find here is the open side: earlier and p
   <tr>
     <td>HerniaCare</td>
     <td>Medical website with a CMS dashboard — Next.js</td>
-    <td align="center"><a href="https://hernia-care.vercel.app/">↗</a></td>
+    <td align="center"><a href="https://palmbeachhernia.com/">↗</a></td>
     <td align="center">View Only</td>
   </tr>
   <tr>
